@@ -1,0 +1,10 @@
+{
+  "name": "Burger King Premium",
+  "description": "A high-converting, modern, premium website for Burger King focused on online orders, app downloads, and loyalty.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
